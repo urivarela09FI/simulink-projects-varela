@@ -44,5 +44,6 @@ Index repository for **Jesús Uriel Varela Cruz** (`urivarela09FI`) — Mechatro
 
 ## 📫 Contact & Background
 
+* **Gmail:** jesusurielvarelacruz@gmail.com
 * **GitHub:** [@urivarela09FI](https://github.com/urivarela09FI)
 * **Focus Areas:** Electrified powertrains, HV/LV battery systems, power electronics, HIL/MIL simulation, and smart manufacturing.
